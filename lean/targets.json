@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5a14beefeecccec9ff6134ca7ef7c9cab04c21fd1bbf64c377c7a54191add731",
-      "source": {
-        "revision": "4b5562c49f699ccb1847692030e9eb9ee68463e3",
-        "path": "README.md",
-        "sha256": "79584e7393ea657d549ccd642b42ca5129b9c58b165150f33fea2d88427e6c5d",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 9, Proposition 3.2",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Fix $q>0$. For $b\\ge2d$ and $0\\le2s\\le b$, the number of partitions of a set with $b$ vertices of each parity into edges and exactly $s$ squares is at most both $\\exp(b(\\log d-1+\\Psi_q(s/b))+E)$ and $\\exp(b(\\log d-1+\\gamma)-(s-\\alpha b)^2/b+E)$, with $E=C_q(bd^{-1/3}+\\log b)$ uniformly for large $d$.",
@@ -37,7 +23,45 @@
           "title": "指定正方形数的平衡划分计数",
           "value": "二次项控制正方形数偏离典型值的幅度。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero times log zero is interpreted as zero at the upper endpoint.",
+        "correspondence": {
+          "conclusion": "Fix $q>0$. For $b\\ge2d$ and $0\\le2s\\le b$, the number of partitions of a set with $b$ vertices of each parity into edges and exactly $s$ squares is at most both $\\exp(b(\\log d-1+\\Psi_q(s/b))+E)$ and $\\exp(b(\\log d-1+\\gamma)-(s-\\alpha b)^2/b+E)$, with $E=C_q(bd^{-1/3}+\\log b)$ uniformly for large $d$.",
+          "correspondence": "A single constant for both estimates is equivalent to taking the larger error constant. It precedes the choice of subset and square count.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $\\Psi_q(x)=\\log(1+q/2)/2-x-(1-2x)\\log(1-2x)/2-x\\log q$, $0\\log0=0$. Parity means parity of the coordinate sum.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $\\Psi_q(x)=\\log(1+q/2)/2-x-(1-2x)\\log(1-2x)/2-x\\log q$, $0\\log0=0$. Parity means parity of the coordinate sum.",
+          "reviewer": "site-review-X7NhwMYoXHHyJTLGh1tp_4DPf5fOHv2_IaIsw8dKVCY",
+          "scope": "p. 9, Proposition 3.2",
+          "source_statement": "Proposition 3.2 . Fix q>0 . For all sufficiently large d , every balanced set A\\subseteq V(Q_{d}) with b\\geq 2d vertices of each parity and every integer 0\\leq s\\leq\\lfloor b/2\\rfloor satisfy C_{d}(A,s)\\leq\\exp\\left(b\\left(\\log d-1+\\Psi_{q}(s/b)\\right)+O_{q}(bd^{-1/3}+\\log b)\\right). (3.3) The error term is uniform over A and s . In particular, C_{d}(A,s)\\leq\\exp\\left(b(\\log d-1+\\gamma)-\\frac{(s-\\alpha b)^{2}}{b}+O(bd^{-1/3}+\\log b)\\right), (3.4) uniformly over the same choices of A and s ."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $\\Psi_q(x)=\\log(1+q/2)/2-x-(1-2x)\\log(1-2x)/2-x\\log q$, $0\\log0=0$. Parity means parity of the coordinate sum.",
+        "evidence": {
+          "audit_sha256": "ed0e6a37bbd12a1c696ec69a958352caba44d9d01a41e02c290e4bebb13c0dec",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0c4ad36e3ca64271025906a681d39587c75376f8dd7235a9a5089ba8d967fe23"
+        },
+        "nonvacuity": "The full cube satisfies the size condition for large dimensions.",
+        "preparer": "site-publication-4b5562c49f699ccb1847692030e9eb9ee68463e3",
+        "reviewer": "site-review-X7NhwMYoXHHyJTLGh1tp_4DPf5fOHv2_IaIsw8dKVCY",
+        "source_sha256": "79584e7393ea657d549ccd642b42ca5129b9c58b165150f33fea2d88427e6c5d",
+        "target_digest": "5a14beefeecccec9ff6134ca7ef7c9cab04c21fd1bbf64c377c7a54191add731"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 9, Proposition 3.2",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "4b5562c49f699ccb1847692030e9eb9ee68463e3",
+        "sha256": "79584e7393ea657d549ccd642b42ca5129b9c58b165150f33fea2d88427e6c5d"
+      },
+      "state": "ready",
+      "target_digest": "5a14beefeecccec9ff6134ca7ef7c9cab04c21fd1bbf64c377c7a54191add731"
     }
   }
 }
