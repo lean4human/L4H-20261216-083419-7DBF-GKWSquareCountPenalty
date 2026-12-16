@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At the largest share the product with the logarithm of zero is zero.",
+      "clause": "subcube-10",
+      "conclusion": "Both printed exponential bounds are asserted.",
+      "definitions": "The function of the square share is copied from equation 3.2.",
+      "dependencies": "Uses the real logarithm, exponential and real powers.",
+      "hypotheses": "The set has at least twice the dimension many vertices per parity.",
+      "nonvacuity": "The whole cube is an admissible set in large dimensions.",
+      "quantifiers": "The constant depends only on the weight and serves all sets.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0c4ad36e3ca64271025906a681d39587c75376f8dd7235a9a5089ba8d967fe23",
+  "repository": "lean4human/L4H-20261216-083419-7DBF-GKWSquareCountPenalty",
+  "reviewer_operation": "site-review-X7NhwMYoXHHyJTLGh1tp_4DPf5fOHv2_IaIsw8dKVCY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The proposition has two upper bounds for the number of partitions of a balanced set into edges and a given number of squares. The target states both for every positive weight, with one constant that is chosen before the dimension, the set and the number of squares.",
+  "source_digest": "79584e7393ea657d549ccd642b42ca5129b9c58b165150f33fea2d88427e6c5d",
+  "target_id": "proposition"
+}
