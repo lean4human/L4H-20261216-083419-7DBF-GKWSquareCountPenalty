@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DBF-GKWSquareCountPenalty",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5a14beefeecccec9ff6134ca7ef7c9cab04c21fd1bbf64c377c7a54191add731",
+      "source": {
+        "revision": "4b5562c49f699ccb1847692030e9eb9ee68463e3",
+        "path": "README.md",
+        "sha256": "79584e7393ea657d549ccd642b42ca5129b9c58b165150f33fea2d88427e6c5d",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 9, Proposition 3.2",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Fix $q>0$. For $b\\ge2d$ and $0\\le2s\\le b$, the number of partitions of a set with $b$ vertices of each parity into edges and exactly $s$ squares is at most both $\\exp(b(\\log d-1+\\Psi_q(s/b))+E)$ and $\\exp(b(\\log d-1+\\gamma)-(s-\\alpha b)^2/b+E)$, with $E=C_q(bd^{-1/3}+\\log b)$ uniformly for large $d$.",
+          "title": "Counting balanced partitions with a prescribed square count",
+          "value": "The quadratic penalty controls deviations from the typical square count."
+        },
+        "zh": {
+          "statement": "固定 $q>0$。当 $b\\ge2d$ 且 $0\\le2s\\le b$ 时，将每种奇偶性各有 $b$ 个顶点的集合分成边和恰好 $s$ 个正方形的方式数同时不超过 $\\exp(b(\\log d-1+\\Psi_q(s/b))+E)$ 和 $\\exp(b(\\log d-1+\\gamma)-(s-\\alpha b)^2/b+E)$。充分大的 $d$ 可统一取 $E=C_q(bd^{-1/3}+\\log b)$。",
+          "title": "指定正方形数的平衡划分计数",
+          "value": "二次项控制正方形数偏离典型值的幅度。"
+        }
+      }
+    }
+  }
 }
